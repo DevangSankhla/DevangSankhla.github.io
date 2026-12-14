@@ -278,10 +278,10 @@ a.row:hover .v,.row a.v:hover{color:var(--acc);transform:translateX(8px)}
 a.row:hover .go{color:var(--acc);transform:translate(4px,-4px)}
 .copy{font:500 12px/1 var(--mono);letter-spacing:.04em;background:transparent;color:var(--inv-ink);border:1px solid var(--inv-line);border-radius:999px;padding:10px 14px;cursor:pointer;transition:background .2s,color .2s,border-color .2s}
 .copy:hover{background:var(--inv-ink);color:var(--inv);border-color:var(--inv-ink)}
-.fb{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font:12px/1 var(--mono);color:var(--inv-soft);padding:28px 0}
-.fb a{text-decoration:none}
+.fb{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font:12px/1 var(--mono);color:var(--inv-soft);padding:28px 0;position:relative;z-index:1}
+.fb a{text-decoration:none;padding:8px 0}
 .fb a:hover{color:var(--inv-ink)}
-.wm{font:400 clamp(64px,16.2vw,260px)/.8 var(--serif);letter-spacing:-.03em;white-space:nowrap;text-align:center;color:transparent;-webkit-text-stroke:1px var(--inv-line);margin:0 -2vw -.06em;user-select:none}
+.wm{font:400 clamp(64px,16.2vw,260px)/.8 var(--serif);letter-spacing:-.03em;white-space:nowrap;text-align:center;color:transparent;-webkit-text-stroke:1px var(--inv-line);margin:0 -2vw -.06em;user-select:none;pointer-events:none}
 .wm em{-webkit-text-stroke-color:color-mix(in srgb,var(--acc) 55%,transparent)}
 
 /* hero intro animation */
